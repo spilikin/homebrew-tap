@@ -1,6 +1,6 @@
 cask "arquake" do
-  version "0.1.0"
-  sha256 "2a9da9eccbefb89d828f487234074b7e32e7abcef67cae700628678c0097c5a7"
+  version "0.2.0"
+  sha256 "a3b91f013521f94bd62e1a54d82ef4864ff3325bec626dc1822cacaac485b83a"
 
   url "https://github.com/spilikin/arquake/releases/download/v#{version}/arquake-#{version}.zip"
   name "arquake"
